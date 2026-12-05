@@ -1,0 +1,7 @@
+# Rune and studio-ui come from the private Studio repo, which cargo can only fetch through git
+# (and its credentials).
+[net]
+git-fetch-with-cli = true
+
+[build]
+rustc-wrapper = "sccache"

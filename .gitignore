@@ -1,8 +1,7 @@
-.build/
+target/
 build/
 .selftest/
 .snap/
+.launch/
 sandbox/
 .DS_Store
-*.xcodeproj/
-.swiftpm/
