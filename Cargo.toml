@@ -11,8 +11,8 @@ name = "Transfer"
 path = "src/main.rs"
 
 [dependencies]
-rune = { git = "https://github.com/eshaanshah1/studio", rev = "4633a38b5baa704d0319187ff9faf706cbae5cae" }
-studio-ui = { git = "https://github.com/eshaanshah1/studio", rev = "4633a38b5baa704d0319187ff9faf706cbae5cae" }
+rune = { git = "https://github.com/eshaanshah1/studio", rev = "63af59b26a05628e57beaba355c13cfb7a660731" }
+studio-ui = { git = "https://github.com/eshaanshah1/studio", rev = "63af59b26a05628e57beaba355c13cfb7a660731" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 uuid = { version = "1", features = ["v4"] }
@@ -27,15 +27,15 @@ snapshot = ["rune/tooling"]
 # not inherit Rune's patches from another workspace, so they sit here too, at that same rev,
 # so everything resolves to one Rune.
 [patch.crates-io]
-winit = { git = "https://github.com/eshaanshah1/studio", rev = "4633a38b5baa704d0319187ff9faf706cbae5cae" }
-sctk-adwaita = { git = "https://github.com/eshaanshah1/studio", rev = "4633a38b5baa704d0319187ff9faf706cbae5cae" }
-parley_engine = { git = "https://github.com/eshaanshah1/studio", rev = "4633a38b5baa704d0319187ff9faf706cbae5cae" }
-wgpu-hal = { git = "https://github.com/eshaanshah1/studio", rev = "4633a38b5baa704d0319187ff9faf706cbae5cae" }
-naga = { git = "https://github.com/eshaanshah1/studio", rev = "4633a38b5baa704d0319187ff9faf706cbae5cae" }
-accesskit_windows = { git = "https://github.com/eshaanshah1/studio", rev = "4633a38b5baa704d0319187ff9faf706cbae5cae" }
-accesskit_macos = { git = "https://github.com/eshaanshah1/studio", rev = "4633a38b5baa704d0319187ff9faf706cbae5cae" }
-accesskit_atspi_common = { git = "https://github.com/eshaanshah1/studio", rev = "4633a38b5baa704d0319187ff9faf706cbae5cae" }
-accesskit_unix = { git = "https://github.com/eshaanshah1/studio", rev = "4633a38b5baa704d0319187ff9faf706cbae5cae" }
+winit = { git = "https://github.com/eshaanshah1/studio", rev = "63af59b26a05628e57beaba355c13cfb7a660731" }
+sctk-adwaita = { git = "https://github.com/eshaanshah1/studio", rev = "63af59b26a05628e57beaba355c13cfb7a660731" }
+parley_engine = { git = "https://github.com/eshaanshah1/studio", rev = "63af59b26a05628e57beaba355c13cfb7a660731" }
+wgpu-hal = { git = "https://github.com/eshaanshah1/studio", rev = "63af59b26a05628e57beaba355c13cfb7a660731" }
+naga = { git = "https://github.com/eshaanshah1/studio", rev = "63af59b26a05628e57beaba355c13cfb7a660731" }
+accesskit_windows = { git = "https://github.com/eshaanshah1/studio", rev = "63af59b26a05628e57beaba355c13cfb7a660731" }
+accesskit_macos = { git = "https://github.com/eshaanshah1/studio", rev = "63af59b26a05628e57beaba355c13cfb7a660731" }
+accesskit_atspi_common = { git = "https://github.com/eshaanshah1/studio", rev = "63af59b26a05628e57beaba355c13cfb7a660731" }
+accesskit_unix = { git = "https://github.com/eshaanshah1/studio", rev = "63af59b26a05628e57beaba355c13cfb7a660731" }
 
 [profile.dev.package."*"]
 opt-level = 2
